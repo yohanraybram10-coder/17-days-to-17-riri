@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d10">
+  <title>17 Days to 17 — A Story for Riri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home">Y <span>♡</span> R</a>
+    <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false">♫ <span>Music off</span></button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="eyebrow">A PRIVATE BIRTHDAY EXPERIENCE</div>
+      <div class="ornament">✦ ───────── ✦</div>
+      <p class="pretitle">A little world made just for</p>
+      <h1>Riri<span class="gold">.</span></h1>
+      <h2>17 DAYS TO 17</h2>
+      <p class="hero-copy">A story written in little moments, endless affection<br>and all the things that make you, you.</p>
+      <a class="primary-button" href="#countdown">Enter your little world <span>↗</span></a>
+      <div class="signature">made with love, by Yoyo</div>
+      <div class="scroll-note">SCROLL TO DISCOVER <span>↓</span></div>
+    </section>
+
+    <section class="section countdown-section" id="countdown">
+      <div class="eyebrow">THE DAY WE'RE CELEBRATING</div>
+      <h2 class="section-title">The countdown to <em>you.</em></h2>
+      <p class="muted">16 January 2027 · Your seventeenth chapter begins.</p>
+      <div class="countdown" aria-live="polite">
+        <div><strong id="days">--</strong><span>days</span></div>
+        <div><strong id="hours">--</strong><span>hours</span></div>
+        <div><strong id="minutes">--</strong><span>minutes</span></div>
+        <div><strong id="seconds">--</strong><span>seconds</span></div>
+      </div>
+      <p class="small-note" id="countdownNote">Counting down to a very special day.</p>
+    </section>
+
+    <section class="section daily-section" id="daily-surprises">
+      <div class="eyebrow">A LITTLE SURPRISE, EVERY DAY</div>
+      <h2 class="section-title">17 days, <em>17 little notes.</em></h2>
+      <p class="muted">A new note opens each day at midnight (India time). Come back tomorrow for the next one. ♡</p>
+      <p class="small-note" id="dailyStatus" aria-live="polite">Checking today's surprise…</p>
+      <div class="daily-grid" id="dailyGrid"></div>
+      <p class="small-note daily-footnote">The notes unlock by calendar date, from 31 December 2026 to 16 January 2027.</p>
+    </section>
+
+    <section class="section story-section" id="story">
+      <div class="eyebrow">CHAPTER I</div>
+      <h2 class="section-title">Where our story <em>began.</em></h2>
+      <div class="date-card">
+        <span class="date-number">06</span>
+        <span class="date-divider"></span>
+        <span class="date-month">FEB<br>2025</span>
+      </div>
+      <p class="story-copy">Some dates become special because of what they start. For us, this one marks the beginning of a story made of conversations, laughter, little moments and memories still waiting to happen.</p>
+      <p class="gold-script">And I'm glad our story began.</p>
+    </section>
+
+    <section class="section letter-section" id="letter">
+      <div class="eyebrow">CHAPTER II</div>
+      <h2 class="section-title">A little letter <em>for you.</em></h2>
+      <button class="letter-envelope" id="letterButton" type="button" aria-expanded="false">
+        <span class="envelope-flap"></span>
+        <span class="seal">Y♡R</span>
+        <span class="envelope-label">OPEN WHEN YOU'RE READY</span>
+      </button>
+      <article class="letter-content" id="letterContent" hidden>
+        <p class="letter-greeting">My Riri,</p>
+        <p>Happy almost-birthday to the girl who makes ordinary days feel a little more special. I hope seventeen brings you new reasons to smile, lovely surprises, and moments that remind you how wonderful you are.</p>
+        <p>Thank you for the laughs, the little things, and for being part of my days. I hope you never forget how appreciated you are. Keep being your wonderfully silly, sweet and completely one-of-a-kind self.</p>
+        <p>Here's to more memories, more laughter, and many beautiful chapters ahead.</p>
+        <p class="letter-signoff">With lots of love,<br><span>Your Yoyo ♡</span></p>
+      </article>
+    </section>
+
+    <section class="section reasons-section" id="reasons">
+      <div class="eyebrow">CHAPTER III</div>
+      <h2 class="section-title">17 little things <em>about you.</em></h2>
+      <p class="muted">Tap a card to reveal a little reminder.</p>
+      <div class="reason-grid" id="reasonGrid"></div>
+      <p class="small-note">You deserve to be celebrated in a thousand little ways.</p>
+    </section>
+
+    <section class="section secrets-section" id="secrets">
+      <div class="eyebrow">CHAPTER IV</div>
+      <h2 class="section-title">A few little <em>secrets.</em></h2>
+      <p class="muted">Some things are better when discovered.</p>
+      <div class="secret-grid">
+        <button class="secret" type="button" data-message="You make even the most ordinary conversations worth remembering.">✦<span>one little star</span></button>
+        <button class="secret" type="button" data-message="Your smile deserves its own standing ovation.">♡<span>one little heart</span></button>
+        <button class="secret" type="button" data-message="No grand occasion needed: you are worth celebrating on regular Tuesdays too.">✧<span>one little wish</span></button>
+      </div>
+      <p class="secret-message" id="secretMessage" aria-live="polite">Choose a little symbol above.</p>
+    </section>
+
+    <section class="finale section" id="finale">
+      <div class="eyebrow">THE FINAL CHAPTER</div>
+      <div class="finale-sparkle">✦ ✧ ✦</div>
+      <p class="pretitle">The moment we've been counting down to</p>
+      <h2>Happy 17th<br><em>Birthday, Riri!</em></h2>
+      <p class="final-copy">May this new chapter bring you joy, courage, beautiful surprises and countless reasons to smile. You deserve a day as lovely as the happiness you bring to the people around you.</p>
+      <div class="cake">🎂</div>
+      <div class="final-signature">Always cheering for you,<br><span>Your Yoyo ♡</span></div>
+      <a class="back-top" href="#home">Back to the beginning ↑</a>
+    </section>
+  </main>
+
+  <footer>MADE FOR RIRI · WITH CARE BY YOYO · 2027</footer>
+  <audio id="backgroundMusic" loop preload="none">
+    <!-- Add a licensed audio file named music.mp3 to this folder, then set the source below. -->
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>
